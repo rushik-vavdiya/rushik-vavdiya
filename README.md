@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Rushik Vavdiya 👋
 
-<!--
-**rushik-vavdiya/rushik-vavdiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | MERN Stack & Shopify
 
-Here are some ideas to get you started:
+I'm a Full Stack Developer focused on building responsive web applications, ecommerce platforms, and REST APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+**Frontend**
+- React.js
+- JavaScript
+- TypeScript
+- Tailwind CSS
+- HTML & CSS
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+
+**Database**
+- MongoDB
+
+**Ecommerce**
+- Shopify
+
+**Tools**
+- Git
+- GitHub
+- Postman
+- VS Code
+
+### 🚀 Featured Project
+
+**ORLA – Multi-Vendor Fashion Ecommerce Platform**
+
+A MERN stack ecommerce marketplace featuring vendor management, product listings, authentication, cart, checkout, and order management.
+
+*Currently in development.*
+
+### 🌐 Connect With Me
+
+- GitHub: https://github.com/rushik-vavdiya
+- Email: rushikvavdiya0@gmail.com
